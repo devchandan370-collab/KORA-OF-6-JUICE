@@ -1,0 +1,8 @@
+{
+  "name": "KORI — Six Flavour Universes",
+  "description": "Interactive six-flavour iced beverage showcase featuring layered botanical ingredients, drink customization, and a curated storefront.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
